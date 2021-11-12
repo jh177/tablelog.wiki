@@ -5,9 +5,9 @@ TableLog, a clone of OpenTable, is a web-based restaurant-reservation applicatio
 ## 1. Hosting on Heroku (11/20/2021, 1day)
 
 ## 2. New account creation, login, and guest/demo login (11/22/2021, 2days)
-*Users can sign up, sign in, log out
-*Users can use a demo login to try the site
-*Users can't use certain features without logging in (create restaurants, add and read reviews, like and favorite restaurants)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (create restaurants, add and read reviews, like and favorite restaurants)
 
 ## 3. Reservations (11/24/2021, 3days)
 * > Users can search restaurants
