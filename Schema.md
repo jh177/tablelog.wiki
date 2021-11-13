@@ -28,6 +28,7 @@
 |_`created_at`_   |datetime   |not null   |
 |_`updated_at`_   |datetime   |not null   |
 
+* index on `[id, category]`
 
 ## `reservations`
 |column name   |data type   |details   |
