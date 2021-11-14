@@ -6,15 +6,17 @@
         id: 1,
         email: "aji@aji.com",
         fname: "Aji",
-        lname: "Hong"
+        lname: "Ruyi"
       },
+
       2: {
         id: 2,
         email: "lucki@lucki.com",
         fname: "Lucki",
-        lname: "Hong"
+        lname: "Ruyi"
       }
     },
+
     restaurants: {
       1: {
         id: 1,
@@ -24,6 +26,7 @@
         address: "10250 Santa Monica Blvd. Suite 200A Suite 200A Los Angeles, CA 90067",
         location: "Los Angeles",
       },
+
       2: {
         id: 2,
         name: "Terra",
@@ -33,6 +36,7 @@
         location: "Los Angeles",
       },
     },
+
     reservations: {
       1: {
         id: 1,
@@ -42,6 +46,7 @@
         time: "7:00pm",
         partySize: 6
       },
+
       2: {
         id: 2,
         userId: 2,
@@ -51,6 +56,7 @@
         partySize: 4
       },
     },
+
     reviews: {
       1: {
         id: 1,
@@ -61,6 +67,7 @@
         restaurantId: 1,
         reviewDate: "08/18/2021"
       },
+
       2: {
         id: 2,
         title: "Great view"
@@ -70,32 +77,39 @@
         restaurantId: 2,
         reviewDate: "07/28/2021"
       },
-      favorites: {
+
+    favorites: {
       1: {
         id: 1,
         userId: 1,
         restaurantId: 1,
       },
+
       2: {
         id: 2,
         userId: 1,
         restaurantId: 2,
       },
-      2: {
+
+      3: {
         id: 3,
         userId: 2,
         restaurantId: 2,
       },
     },
-  }
+  },
+
   ui: {
     loading: true/false,
     modal: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     signUp: ["Username or password cannot be blank"]
   },
+
   session: { currentUserId: 1 }
+
 }
 ```
