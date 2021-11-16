@@ -23,6 +23,16 @@
 * `PATCH` `/api/reservations/:id` -edits a reservation of the current logged in user
 * `DELETE` `/api/reservations/:id` -removes a reservation of the current logged in user
 
+### `reviews`
+* `GET` `/api/reviews` -returns a list of reviews of the current logged in user
+* `GET` `/api/reviews/:id` -returns a review of the current logged in user
+* `POST` `/api/reviews` -creates a review of the current logged in user
+* `PATCH` `/api/reviews/:id` -edits a review of the current logged in user
+* `DELETE` `/api/reviews/:id` -removes a review of the current logged in user
 
+### `favorites`
+* `GET` `/api/favorites` -returns a list of favorited restaurants of the current logged in user
+* `POST` `/api/favorites` -adds a restaurant to the list of favorited restaurants of the current logged in user
+* `DELETE` `/api/favorites/:id` -removes a restaurant from the list of favorited restaurants of the current logged in user
 
 
