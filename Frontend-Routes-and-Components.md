@@ -7,6 +7,21 @@
 * `/signup`
   * `SessionForm`
 * `/restaurants`
-  * `RestaurantList`
-    * `RestaurantListItem`
-
+  * `RestaurantIndex`
+    * `RestaurantIndexItem`
+* `/restaurants/:restaurantId`
+  * `RestaurantDetail`
+  * `ReservationForm`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+* `/my/profile`
+  * `UpcomingReservationList`
+    * `UpcomingReservationItem`
+  * `PastReservationList`
+    * `PastReservationItem`
+      * `ReviewItem`
+* `/my/favorites`
+  * `FavRestaurantList`
+    * `FavRestaurantItem`
+* `/feedback/:reservationId`
+  * `ReviewForm`
