@@ -14,13 +14,13 @@
   * `ReservationForm`
   * `ReviewIndex`
     * `ReviewIndexItem`
-* `/my/profile`
+* `/profile`
   * `UpcomingReservationList`
     * `UpcomingReservationItem`
   * `PastReservationList`
     * `PastReservationItem`
       * `ReviewItem`
-* `/my/favorites`
+* `/favorites`
   * `FavRestaurantList`
     * `FavRestaurantItem`
 * `/feedback/:reservationId`
