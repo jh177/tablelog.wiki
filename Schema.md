@@ -36,8 +36,7 @@
 |_`id`_   |integer   |not null, primary key   |
 |_`user_id`_  |integer   |not null, foreign key  |
 |_`restaurant_id`_  |integer   |not null, foreign key  |
-|_`date`_  |datetime   |not null  |
-|_`time`_  |datetime   |not null  |
+|_`date_time`_  |datetime   |not null  |
 |_`party_size`_  |integer   |not null  |
 |_`created_at`_   |datetime   |not null   |
 |_`updated_at`_   |datetime   |not null   |
