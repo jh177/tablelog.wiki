@@ -15,6 +15,7 @@
 ### `restaurants`
 * `GET` `/api/restaurants` -return a list of restaurants
 * `GET` `/api/restaurants/:id` -returns restaurant
+* `GET` `/api/restaurants/:id/reviews` -returns all the reviews of the restaurant
 
 ### `reservations`
 * `GET` `/api/reservations` -returns a list of reservations of the current logged in user
