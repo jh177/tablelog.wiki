@@ -24,11 +24,12 @@
 |_`description`_  |text   |not null  |
 |_`category`_  |string   |not null  |
 |_`address`_  |string   |not null  |
-|_`location`_  |string   |not null  |
+|_`city`_  |string   |not null  |
 |_`created_at`_   |datetime   |not null   |
 |_`updated_at`_   |datetime   |not null   |
 
 * index on `[id, category]`
+* index on `[name, address]`
 
 ## `reservations`
 |column name   |data type   |details   |
