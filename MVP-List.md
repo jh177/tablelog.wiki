@@ -9,7 +9,7 @@ TableLog, a clone of OpenTable, is a web-based restaurant-reservation applicatio
 ### 2. New account creation, login, and guest/demo login (11/22/2021, 2days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (create restaurants, add and read reviews, like and favorite restaurants)
+* Users can't use certain features without logging in (make reservations, add and read reviews, like and favorite restaurants)
 
 ### 3. Restaurants (11/24/2021, 2days)
 * Users can view a list of restaurants
