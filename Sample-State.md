@@ -24,7 +24,7 @@
         description: "Storied Sichuanese cuisine and authentic Meizhou innovations",
         category: "Chinese",
         address: "10250 Santa Monica Blvd. Suite 200A Suite 200A Los Angeles, CA 90067",
-        location: "Los Angeles",
+        city: "Los Angeles",
       },
 
       2: {
@@ -33,7 +33,7 @@
         description: "Rooftop restaurant featuring a wood-burning Italian grill",
         category: "Italian",
         address: "10250 Santa Monica Blvd Los Angeles, CA 90067",
-        location: "Los Angeles",
+        city: "Los Angeles",
       },
     },
 
