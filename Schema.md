@@ -38,7 +38,8 @@
 |_`id`_   |integer   |not null, primary key   |
 |_`user_id`_  |integer   |not null, foreign key  |
 |_`restaurant_id`_  |integer   |not null, foreign key  |
-|_`date_time`_  |datetime   |not null  |
+|_`date`_  |date  |not null  |
+|_`time`_  |string   |not null  |
 |_`party_size`_  |integer   |not null  |
 |_`created_at`_   |datetime   |not null   |
 |_`updated_at`_   |datetime   |not null   |
@@ -47,7 +48,7 @@
 * `restaurant_id` references `restaurants`
 * index on `[user_id]`
 * index on `[restaurant_id]`
-* index on `[user_id, restaurant_id, date_time] unique: true`
+* index on `[user_id, restaurant_id, date, time] unique: true`
 
 
 ## `reviews`
