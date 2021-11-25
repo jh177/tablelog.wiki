@@ -42,7 +42,8 @@
         id: 1,
         userId: 1,
         restaurantId: 1,
-        dateTime: 12/2/2021 7:00pm,
+        date: 12/2/2021,
+        time: "7:00 PM",
         partySize: 6
       },
 
@@ -50,7 +51,8 @@
         id: 2,
         userId: 2,
         restaurantId: 2,
-        dateTime: 12/25/2021 6:00pm,
+        date: 12/25/2021
+        time: "6:00 PM",
         partySize: 4
       },
     },
