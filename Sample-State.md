@@ -51,7 +51,7 @@
         id: 2,
         userId: 2,
         restaurantId: 2,
-        date: 12/25/2021
+        date: 12/25/2021,
         time: "6:00 PM",
         partySize: 4
       },
