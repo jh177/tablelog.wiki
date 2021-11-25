@@ -28,8 +28,9 @@
 |_`created_at`_   |datetime   |not null   |
 |_`updated_at`_   |datetime   |not null   |
 
-* index on `[id, category]`
-* index on `[name, address]`
+* index on `[category]`
+* index on `[id, category] unique:true`
+* index on `[name, address] unique:true`
 
 ## `reservations`
 |column name   |data type   |details   |
@@ -44,7 +45,9 @@
 
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
-* index on `[user_id, restaurant_id, date_time]`
+* index on `[user_id]`
+* index on `[restaurant_id]`
+* index on `[user_id, restaurant_id, date_time] unique: true`
 
 
 ## `reviews`
