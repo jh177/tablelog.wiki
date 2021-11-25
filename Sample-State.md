@@ -42,7 +42,7 @@
         id: 1,
         userId: 1,
         restaurantId: 1,
-        date: 12/2/2021,
+        date: 12-2-2021,
         time: "7:00 PM",
         partySize: 6
       },
@@ -51,7 +51,7 @@
         id: 2,
         userId: 2,
         restaurantId: 2,
-        date: 12/25/2021,
+        date: 12-25-2021,
         time: "6:00 PM",
         partySize: 4
       },
@@ -65,7 +65,7 @@
         content: "I am a regular and I love the food. This place is also dog-friendly",
         authorId: 1,
         restaurantId: 1,
-        reviewDate: "08/18/2021"
+        reviewDate: "08-18-2021"
       },
 
       2: {
@@ -75,7 +75,7 @@
         content: "Fabulous outdoor dining area. Had an amazing time!",
         authorId: 2,
         restaurantId: 2,
-        reviewDate: "07/28/2021"
+        reviewDate: "07-28-2021"
       },
 
     favorites: {
