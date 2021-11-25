@@ -44,8 +44,7 @@
 
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
-* index on `[restaurant_id, date, time]`
-* index on `[user_id, restaurant_id, date, time]`
+* index on `[user_id, restaurant_id, date_time]`
 
 
 ## `reviews`
