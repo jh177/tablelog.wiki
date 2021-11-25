@@ -58,9 +58,9 @@
     reviews: {
       1: {
         id: 1,
-        title: "Authentic Chinese food"
+        title: "Authentic Chinese food",
         rating: 5,
-        content: "I am a regular and I love the food. This place is also dog-friendly"
+        content: "I am a regular and I love the food. This place is also dog-friendly",
         authorId: 1,
         restaurantId: 1,
         reviewDate: "08/18/2021"
@@ -68,9 +68,9 @@
 
       2: {
         id: 2,
-        title: "Great view"
+        title: "Great view",
         rating: 5,
-        content: "Fabulous outdoor dining area. Had an amazing time!"
+        content: "Fabulous outdoor dining area. Had an amazing time!",
         authorId: 2,
         restaurantId: 2,
         reviewDate: "07/28/2021"
