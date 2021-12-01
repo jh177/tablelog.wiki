@@ -42,5 +42,5 @@ TableLog, a clone of OpenTable, is a web-based restaurant-reservation applicatio
 * Users can discover listed restaurants categorized by location
 
 
-### 3: points for bookings on the site
+### 3 Points for bookings on the site
 * Logged in users can earn points for reserving tables
